@@ -33,6 +33,7 @@ plugins:
 #   - vendor/ruby/
 
 timezone: Asia/Tokyo
+future: true # show AAAI 2027 (dated 2027-01-01) under 2027
 
 collections:
   - publications
